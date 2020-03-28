@@ -6,3 +6,4 @@
 | tzimosh | ![the shroud of the elder gods](https://github.com/NathanielInman/AdventuresUnlimited/raw/master/items/item-the-shroud-of-the-elder-gods.png) |
 | renault house | ![a steel chest-plate](https://github.com/NathanielInman/AdventuresUnlimited/raw/master/items/item-a-steel-chest-plate.png) |
 | drow mines | ![a black tunic](https://github.com/NathanielInman/AdventuresUnlimited/raw/master/items/item-a-black-tunic.png) |
+| mines of noal'xyn, foreman loahan | ![a mithril vest](https://github.com/NathanielInman/AdventuresUnlimited/raw/master/items/item-a-mithril-vest.png) |
